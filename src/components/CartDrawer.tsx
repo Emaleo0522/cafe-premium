@@ -142,7 +142,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                     strokeLinejoin="round"
                   />
                 </svg>
-                <p className="cart-drawer__empty-text">Tu carrito esta vacio</p>
+                <p className="cart-drawer__empty-text">Tu carrito está vacío</p>
                 <p className="cart-drawer__empty-hint">
                   Explora nuestros cafes de origen y agrega tus favoritos
                 </p>

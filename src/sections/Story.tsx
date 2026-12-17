@@ -63,7 +63,7 @@ export default function Story() {
   const isInView = useInView(sectionRef, { once: true, margin: '-100px' })
 
   return (
-    <SectionWrapper id="historia" bg="historia" grain>
+    <SectionWrapper id="historia" bg="historia" grain className="section--clip-x">
       <div ref={sectionRef} className="historia-layout">
         <div className="grid-historia">
 

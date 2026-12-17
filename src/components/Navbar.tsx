@@ -239,7 +239,7 @@ export default function Navbar({ activeSectionId = '' }: NavbarProps) {
               type="button"
               className="navbar__cart-btn"
               onClick={() => setIsCartOpen(true)}
-              aria-label={`Carrito${totalItems > 0 ? `, ${totalItems} items` : ', vacio'}`}
+              aria-label={`Carrito${totalItems > 0 ? `, ${totalItems} items` : ', vacío'}`}
               aria-expanded={isCartOpen}
             >
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">

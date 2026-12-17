@@ -45,6 +45,10 @@
 /* Secciones con overflow hidden para contener elementos rotos */
 .section--clipped { overflow: hidden; }
 
+/* Recorta solo el eje X: las animaciones de entrada que arrancan corridas
+   a la derecha no estiran la página en celular (overflow del body no alcanza ahí) */
+.section--clip-x { overflow-x: clip; }
+
 /* ============================================================
    GRID — SISTEMA GENERAL
    ============================================================ */
