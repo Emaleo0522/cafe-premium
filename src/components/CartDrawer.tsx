@@ -144,7 +144,7 @@ export default function CartDrawer({ isOpen, onClose }: CartDrawerProps) {
                 </svg>
                 <p className="cart-drawer__empty-text">Tu carrito está vacío</p>
                 <p className="cart-drawer__empty-hint">
-                  Explora nuestros cafes de origen y agrega tus favoritos
+                  Explora nuestros cafés de origen y agrega tus favoritos
                 </p>
               </div>
             ) : (
