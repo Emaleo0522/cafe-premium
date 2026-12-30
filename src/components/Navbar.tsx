@@ -158,7 +158,7 @@ export default function Navbar({ activeSectionId = '' }: NavbarProps) {
   return (
     <>
       <header
-        className={`navbar${isScrolled ? ' navbar--scrolled' : ''}`}
+        className={`navbar${isScrolled ? ' navbar--scrolled' : ''}${isOpen ? ' navbar--menu-open' : ''}`}
         role="banner"
       >
         <div className="navbar__inner">
@@ -169,6 +169,7 @@ export default function Navbar({ activeSectionId = '' }: NavbarProps) {
             aria-label="TORRË — Café de Origen, volver al inicio"
             onClick={(e) => {
               e.preventDefault()
+              setIsOpen(false)
               window.scrollTo({ top: 0, behavior: 'smooth' })
             }}
           >
@@ -238,7 +239,10 @@ export default function Navbar({ activeSectionId = '' }: NavbarProps) {
             <button
               type="button"
               className="navbar__cart-btn"
-              onClick={() => setIsCartOpen(true)}
+              onClick={() => {
+                setIsOpen(false)
+                setIsCartOpen(true)
+              }}
               aria-label={`Carrito${totalItems > 0 ? `, ${totalItems} items` : ', vacío'}`}
               aria-expanded={isCartOpen}
             >
@@ -274,7 +278,6 @@ export default function Navbar({ activeSectionId = '' }: NavbarProps) {
             aria-expanded={isOpen}
             aria-controls="mobile-nav-menu"
             onClick={() => setIsOpen((prev) => !prev)}
-            style={{ padding: '0.5rem', margin: '-0.5rem' }}
           >
             <motion.span
               className="navbar__hamburger-line"
